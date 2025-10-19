@@ -1,0 +1,32 @@
+{
+  "name": "Clínica de Belleza Meraki",
+  "description": "Una aplicación para gestionar pacientes de una clínica de estética y belleza, con seguimiento de progreso, citas y consejos personalizados por IA. Permite roles de administrador y paciente.",
+  "requestFramePermissions": [],
+  "manifest": {
+    "short_name": "Belleza IA",
+    "name": "Clínica de Belleza IA",
+    "icons": [
+      {
+        "src": "https://img.icons8.com/fluency/96/flower.png",
+        "type": "image/png",
+        "sizes": "96x96"
+      },
+      {
+        "src": "https://img.icons8.com/fluency/192/flower.png",
+        "type": "image/png",
+        "sizes": "192x192"
+      },
+      {
+        "src": "https://img.icons8.com/fluency/512/flower.png",
+        "type": "image/png",
+        "sizes": "512x512",
+        "purpose": "any maskable"
+      }
+    ],
+    "start_url": ".",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "theme_color": "#ec4899",
+    "background_color": "#fdf2f8"
+  }
+}
